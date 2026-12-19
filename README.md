@@ -84,3 +84,7 @@ npm run dev
 ## Author
 
 Developed as a Java Full Stack Development project using Spring Boot, React and AI integration.
+
+## Frontend Repository
+
+[Smart Email Assistant Frontend](https://github.com/lakhan827/smart-email-assistant-frontend)
